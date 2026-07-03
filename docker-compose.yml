@@ -1,0 +1,14 @@
+services:
+  healthcheck:
+    build: .
+    container_name: veridid-healthcheck
+    ports:
+      - "${APP_PORT:-3000}:3000"
+    env_file:
+      - .env
+    volumes:
+      - healthcheck-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  healthcheck-data:

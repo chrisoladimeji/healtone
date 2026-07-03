@@ -1,0 +1,19 @@
+[
+  { "name": "veridid-website",  "url": "http://localhost:4001/health" },
+  { "name": "prerequisites",    "url": "http://localhost:4002/health" },
+  { "name": "faucet",           "url": "http://localhost:4003/health" },
+  { "name": "demo-websites",    "url": "http://localhost:4004/health" },
+  { "name": "demo-workflows",   "url": "http://localhost:4005/health" },
+  { "name": "crms-web",         "url": "http://localhost:4006/health" },
+  { "name": "blockchain",       "url": "http://localhost:4007/health" },
+  { "name": "crms-server",      "url": "http://localhost:4008/health" },
+  { "name": "mediator",         "url": "http://localhost:4009/health" },
+  { "name": "database",         "url": "http://localhost:4010/health" },
+  { "name": "cleanup-service",  "url": "http://localhost:4011/health" },
+  { "name": "log-aggregator",   "url": "http://localhost:4012/health" },
+  { "name": "oladimeji-website", "url": "http://localhost:4013/health" },
+  { "name": "oladimeji-api",     "url": "http://localhost:4014/health" },
+  { "name": "dave-db",      "url": "http://localhost:4015/health" },
+  { "name": "dave-api",     "url": "http://localhost:4016/health" },
+  { "name": "dave-web",     "url": "http://localhost:4017/health" }
+]
